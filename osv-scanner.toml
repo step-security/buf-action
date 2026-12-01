@@ -1,0 +1,7 @@
+[[IgnoredVulns]]
+id = "GHSA-ghv9-86vm-4v8m"
+reason = "cross-spawn is a dev-only dependency and is not shipped in the action"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch is not exposed to untrusted input in this action"
