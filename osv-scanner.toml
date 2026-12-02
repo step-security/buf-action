@@ -5,3 +5,7 @@ reason = "cross-spawn is a dev-only dependency and is not shipped in the action"
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 reason = "minimatch is not exposed to untrusted input in this action"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch.escape() is not called by this action; minimatch is a transitive dependency of @actions/glob used only for pattern matching"
